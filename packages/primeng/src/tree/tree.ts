@@ -317,7 +317,7 @@ export class UITreeNode extends BaseComponent implements OnInit {
         let dragNode = this.tree.dragNode;
         let dragNodeIndex = this.tree.dragNodeIndex;
         let dragNodeScope = this.tree.dragNodeScope;
-        let isValidDropPointIndex = this.tree.dragNodeTree === this.tree ? position === 1 || dragNodeIndex !== <number>this.index - 1 : true;
+        let isValidDropPointIndex = this.tree.dragNodeTree === this.tree ? !(position === -1 && dragNodeIndex === <number>this.index) && !(position === 1 && dragNodeIndex === <number>this.index + 1) : true;
 
         if (this.tree.allowDrop(<TreeNode>dragNode, <TreeNode>this.node, dragNodeScope) && isValidDropPointIndex) {
             let dropParams = { ...this.createDropPointEventMetadata(<number>position) };
