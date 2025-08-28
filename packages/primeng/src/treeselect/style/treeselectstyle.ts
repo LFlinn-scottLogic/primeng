@@ -52,6 +52,7 @@ const classes = {
     ],
     chip: 'p-treeselect-chip-item',
     pcChip: 'p-treeselect-chip',
+    clearIcon: 'p-treeselect-clear-icon',
     dropdown: 'p-treeselect-dropdown',
     dropdownIcon: 'p-treeselect-dropdown-icon',
     panel: 'p-treeselect-overlay p-component-overlay p-component',
@@ -100,6 +101,10 @@ export enum TreeSelectClasses {
      * Class name of the chip element
      */
     pcChip = 'p-treeselect-chip',
+    /**
+     * Class name of the clear icon element
+     */
+    clearIcon = 'p-treeselect-clear-icon',
     /**
      * Class name of the dropdown element
      */
